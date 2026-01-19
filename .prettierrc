@@ -1,0 +1,22 @@
+{
+	"useTabs": true,
+	"singleQuote": true,
+	"trailingComma": "es5",
+	"printWidth": 100,
+	"plugins": [
+    "prettier-plugin-svelte", 
+    "prettier-plugin-tailwindcss"
+  ],
+	"overrides": [
+    {
+      "files": "*.svelte",
+			"options": {
+        "parser": "svelte"
+			}
+		}
+	],
+  "svelteSortOrder": "options-scripts-markup-styles",
+  "svelteBracketNewLine": false,
+  "svelteAllowShorthand": false,
+  "svelteIndentScriptAndStyle": false
+}
